@@ -1,0 +1,2 @@
+2026-11-06;1723823397;Axel Jacome;Estructura de datos;A102;3;11:03;11:03
+2026-12-21;1809012345;Isabella Grace Moreno;Compiladores;A101;2;09:00;09:00
